@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>MerakOne</title>
+  <meta name="description" content="This was a MerakOne Website created by Brandmount">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="/assets/img/logoM.png" rel="icon">
+  <link href="assets/img/logoM.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.image-hover-slider').forEach(item => {
+      const imgElement = item.querySelector('.main-img');
+      const images = JSON.parse(item.getAttribute('data-images'));
+      let index = 0;
+      let interval;
+
+      item.addEventListener('mouseenter', () => {
+        interval = setInterval(() => {
+          index = (index + 1) % images.length;
+          imgElement.src = images[index];
+        }, 1000);
+      });
+
+      item.addEventListener('mouseleave', () => {
+        clearInterval(interval);
+        index = 0;
+        imgElement.src = images[0];
+      });
+    });
+  });
+</script>
+
+</head>
+
+<body class="blog-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center">
+
+      <a href="/home" class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="/assets/img/logo.png" alt=""> -->
+        <img src="/assets//img/favicon.png" alt="Merak One" class="sitename" />
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+
+      <script>
+  let lastScrollTop = 0;
+  const header = document.getElementById("header");
+
+  window.addEventListener("scroll", function () {
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (currentScroll > lastScrollTop && currentScroll > 100) {
+      // Scrolling down – hide header
+      header.classList.add("hide-header");
+      header.classList.remove("header-blur");
+    } else if (currentScroll < lastScrollTop) {
+      // Scrolling up – show header with black background
+      header.classList.remove("hide-header");
+      header.classList.add("header-blur");
+    }
+
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+  });
+</script>
+
+
+
+        <ul>
+          <li><a href="/index.html">HOME</a></li>
+          <li><a href="/about/about.html">ABOUT US </a></li>
+          <li><a href="/services.html">SERVICES</a></li>
+          <li><a href="/clients.html">CLIENTS</a></li>
+          <li class=""><a href="/projects.html" class="active"><span>PROJECTS</span> <i class="bi  "></i></a>
+          <li><a href="/contact.html">CONTACT</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+
+
+    <!-- Blog Posts Section -->
+   <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>PROJECTS</h2>
+        <p class="montserrat"
+          style="font-family: 'Montserrat', sans-serif; max-width: 600px; font-size: 16px; line-height: 1.6; margin: 0 auto; text-align: center; color: black;">
+          Thoughtfully designed. Expertly executed. Every project reflects our commitment to excellence and individuality.
+        </p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <!-- Portfolio Item 1 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/RayBan1.jpeg", "/assets/img/masonry-portfolio/RayBan2.jpeg", "/assets/img/masonry-portfolio/RayBan3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/RayBan1.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>SUN GLASS HUT</h4>
+                <p>ANDALUS MALL, JEDDAH</p>
+                <a href="/assets/img/masonry-portfolio/RayBan1.jpeg" data-gallery="gallery-RayBan" class="glightbox preview-link">
+                 <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/RayBan2.jpeg" data-gallery="gallery-RayBan" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/RayBan3.jpeg" data-gallery="gallery-RayBan" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Intimissmi.JPG", "/assets/img/masonry-portfolio/Intimissimi2.JPG", "/assets/img/masonry-portfolio/Intimissimi3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Intimissmi.JPG" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>INTIMISSMI</h4>
+                <p>PANORAMA MALL RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Intimissmi.JPG" data-gallery="gallery-intimissimi" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Intimissimi2.JPG" data-gallery="gallery-intimissimi" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Intimissimi3.JPG" data-gallery="gallery-intimissimi" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 3 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Reserved1.JPG", "/assets/img/masonry-portfolio/Reserved2.JPG", "/assets/img/masonry-portfolio/Reserved3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Reserved1.JPG" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>RESERVED</h4>
+                <p>GALLERY MALL, RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Reserved1.JPG" data-gallery="gallery-reserved" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Reserved2.JPG" data-gallery="gallery-reserved" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Reserved3.JPG" data-gallery="gallery-reserved" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 4 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/DaisoJap1.jpg", "/assets/img/masonry-portfolio/DaisoJap2.jpg", "/assets/img/masonry-portfolio/DaisoJap3.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/DaisoJap1.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>DAISO JAPAN</h4>
+                <p>SALAM MALL, JEDDAH</p>
+                <a href="/assets/img/masonry-portfolio/DaisoJap1.jpg" data-gallery="gallery-DaisoJapan" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/DaisoJap2.jpg" data-gallery="gallery-DaisoJapan" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/DaisoJap3.jpg" data-gallery="gallery-DaisoJapan" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 5 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Jaw1.jpeg", "/assets/img/masonry-portfolio/Jaw2.jpg", "/assets/img/masonry-portfolio/Jaw3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Jaw1.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>JAWAHARA</h4>
+                <p>PARK AVENUE RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Jaw1.jpeg" data-gallery="gallery-Jawahara" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Jaw2.jpg" data-gallery="gallery-Jawahara" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Jaw3.jpeg" data-gallery="gallery-Jawahara" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 6 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/AlhussainiLavanda.jpeg", "/assets/img/masonry-portfolio/Alhussaini2.jpeg", "/assets/img/masonry-portfolio/Alhussaini3.png"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/AlhussainiLavanda.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>AL HUSSAINI</h4>
+                <p>LAVANDA PARK ABHA</p>
+                <a href="/assets/img/masonry-portfolio/AlhussainiLavanda.jpeg" data-gallery="gallery-AlhussainiLavanda" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Alhussaini2.jpeg" data-gallery="gallery-AlhussainiLavanda" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Alhussaini3.png" data-gallery="gallery-AlhussainiLavanda" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 7 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Deichmann1.jpg", "/assets/img/masonry-portfolio/Deichmann.jpg", "/assets/img/masonry-portfolio/Deichmann3.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Deichmann.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>DEICHMANN</h4>
+                <p>THE VILLAGE MALL , JEDDAH</p>
+                <a href="/assets/img/masonry-portfolio/Deichmann1.jpg" data-gallery="gallery-Deichmann" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Deichmann2.jpg" data-gallery="gallery-Deichmann" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Deichmann3.jpg" data-gallery="gallery-Deichmann" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 8 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/DaisoAziz1.jpg", "/assets/img/masonry-portfolio/DaisoAziz2.jpg", "/assets/img/masonry-portfolio/DaisoAziz.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/DaisoAziz1.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>DAISO JAPAN</h4>
+                <p>AZIZ MALL , JEDDAH</p>
+                <a href="/assets/img/masonry-portfolio/DaisoAziz1.jpg" data-gallery="gallery-DaizoAziz" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/DaisoAziz2.jpg" data-gallery="gallery-DaizoAziz" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/DaisoAziz.jpg" data-gallery="gallery-DaizoAziz" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 9 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Veromoda1.JPG", "/assets/img/masonry-portfolio/Veromoda2.JPG", "/assets/img/masonry-portfolio/Veromoda3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/IMG9.JPG" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>VEROMODA</h4>
+                <p>AL NAKHEEL MALL, RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Veromoda1.JPG" data-gallery="gallery-veromoda" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Veromoda2.JPG" data-gallery="gallery-veromoda" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Veromoda3.jpeg" data-gallery="gallery-veromoda" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 10 -->
+                    <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Paul5.jpeg", "/assets/img/masonry-portfolio/Paulcaf2.jpeg", "/assets/img/masonry-portfolio/Paulcaf3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Paul5.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>PAUL LE CAFE</h4>
+                <p>PANORAMA MALL , RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Paulcaf2.jpeg" data-gallery="gallery-paul" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Paulcaf3.jpeg" data-gallery="gallery-paul" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Paul5.jpeg" data-gallery="gallery-paul" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+
+       
+        
+
+            <!-- Portfolio Item 11 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/KikoRedsea1.jpg", "/assets/img/masonry-portfolio/KikoRedsea2.jpg", "/assets/img/masonry-portfolio/KikoRedsea3.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/KikoRedsea1.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>KIKO MILANO</h4>
+                <p>RED SEA MALL, JEDDAH</p>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea2.jpg" data-gallery="gallery-kiko-red" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea3.jpg" data-gallery="gallery-kiko-red" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea1.jpg" data-gallery="gallery-kiko-red" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 12 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/KikoRiyadh1.JPG", "/assets/img/masonry-portfolio/KikoRiyadh2.JPG", "/assets/img/masonry-portfolio/KikoRiyadh3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/KikoRiyadh1.JPG" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>KIKO MILANO</h4>
+                <p>RIYADH GALLERY</p>
+                <a href="/assets/img/masonry-portfolio/KikoRiyadh2.JPG" data-gallery="gallery-kiko-gallery" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/KikoRiyadh3.JPG" data-gallery="gallery-kiko-gallery" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/KikoRiyadh2.JPG" data-gallery="gallery-kiko-gallery" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 13 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/SunglassPano1.JPG", "/assets/img/masonry-portfolio/SunglassPano2.JPG", "/assets/img/masonry-portfolio/SunglassPano3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/SunglassPano1.JPG" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>SUN GLASS HUT</h4>
+                <p>PANORAMA MALL RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/SunglassPano2.JPG" data-gallery="gallery-sunglass-panorama" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/SunglassPano3.JPG" data-gallery="gallery-sunglass-panorama" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/SunglassPano4.JPG" data-gallery="gallery-sunglass-panorama" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 14 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Alhussaini1.jpeg", "/assets/img/masonry-portfolio/AlhissanJizan2.jpeg", "/assets/img/masonry-portfolio/AlhissanJizan3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Alhussaini1.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>AL HUSSAINI</h4>
+                <p>KADI MALL JIZAN</p>
+                <a href="/assets/img/masonry-portfolio/AlhissanJizan1.jpeg" data-gallery="gallery-alhussaini-kadi" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/AlhissanJizan2.jpeg" data-gallery="gallery-alhussaini-kadi" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/AlhissanJizan3.jpeg" data-gallery="gallery-alhussaini-kadi" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 15 -->
+               <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Gissah2.jpeg", "/assets/img/masonry-portfolio/Gissah3.jpeg", "/assets/img/masonry-portfolio/Gissah.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Gissah3.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>GISSAH PERFUMES</h4>
+                <p>AL HASA MALL</p>
+                <a href="/assets/img/masonry-portfolio/Gissah.jpeg" data-gallery="gallery-gissah" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Gissah2.jpeg" data-gallery="gallery-gissah" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Gissah3.jpeg" data-gallery="gallery-gissah" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 16 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/KikoRedsea1.jpg", "/assets/img/masonry-portfolio/KikoRedsea2.jpg", "/assets/img/masonry-portfolio/KikoRedsea3.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/KikoRedsea1.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>KIKO MILANO</h4>
+                <p>VILLAGIO MALL RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea1.jpg" data-gallery="gallery-kiko-villagio" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea2.jpg" data-gallery="gallery-kiko-villagio" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/KikoRedsea3.jpg" data-gallery="gallery-kiko-villagio" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 17 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/601.jpeg", "/assets/img/masonry-portfolio/602.jpeg", "/assets/img/masonry-portfolio/603.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/60Sec.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>60 SEC</h4>
+                <p>AMWAH MALL AKHOBAR</p>
+                <a href="/assets/img/masonry-portfolio/601.jpeg" data-gallery="gallery-60sec" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/602.jpeg" data-gallery="gallery-60sec" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/603.jpeg" data-gallery="gallery-60sec" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+             <!-- Portfolio Item 17 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Aljazeera2.jpg", "/assets/img/masonry-portfolio/Aljazeera3.jpg", "/assets/img/masonry-portfolio/Aljazeera4.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/Aljazeer1.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>AL JAZEERA PERFUMES</h4>
+                <p>PANORAMA MALL , RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Aljazeera2.jpg" data-gallery="gallery-al-Jazeera" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Aljazeera3.jpg" data-gallery="gallery-al-Jazeera" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Aljazeera4.jpg" data-gallery="gallery-al-Jazeera" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+    
+
+            
+
+            <!-- Portfolio Item 19 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/Intimissimi1.JPG", "/assets/img/masonry-portfolio/Intimissimi2.JPG", "/assets/img/masonry-portfolio/Intimissimi3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/IntimissmiPark.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>INTIMISSMI</h4>
+                <p>PARK AVENUE , RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/Intimissimi1.JPG" data-gallery="gallery-intimissmi-park" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/Intimissimi2.JPG" data-gallery="gallery-intimissmi-park" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/Intimissimi3.JPG" data-gallery="gallery-intimissmi-park" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 19 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/KikoKingdom1.JPG", "/assets/img/masonry-portfolio/KikoKingdom2.JPG", "/assets/img/masonry-portfolio/KikoKingdom3.JPG"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/KIKOKING.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>KIKO MILANO</h4>
+                <p>KINGDOM CENTER RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/KikoKingdom1.JPG" data-gallery="gallery-kiko-kingdom" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/KikoKingdom2.JPG" data-gallery="gallery-kiko-kingdom" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/KikoKingdom3.JPG" data-gallery="gallery-kiko-kingdom" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 20 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/GIO1.jpeg", "/assets/img/masonry-portfolio/GIO2.jpeg", "/assets/img/masonry-portfolio/GIO3.jpeg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/GIO1.jpeg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>GIORDANO</h4>
+                <p>VILLAGIO MALL RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/GIO2.jpeg" data-gallery="gallery-giordano" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/GIO3.jpeg" data-gallery="gallery-giordano" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/GIO4.jpeg" data-gallery="gallery-giordano" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+            <!-- Portfolio Item 21 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product image-hover-slider"
+              data-images='["/assets/img/masonry-portfolio/BFL2.jpeg", "/assets/img/masonry-portfolio/BFL3.jpg", "/assets/img/masonry-portfolio/BFL4.jpg"]'>
+              
+              <img loading="lazy" src="/assets/img/masonry-portfolio/BFL4.jpg" class="img-fluid main-img loading="lazy" fade-img" alt="">
+
+              <div class="portfolio-info" style="cursor: pointer;">
+                <h4>BRAND FOR LESS</h4>
+                <p>PARK AVENUE MALL RIYADH</p>
+                <a href="/assets/img/masonry-portfolio/BFL2.jpeg" data-gallery="gallery-brand-for-less" class="glightbox preview-link">
+                <i class="bi bi-image"></i><span style="font-size: 16px;" class="m-2 montserrat">Show More</span>
+                </a>
+                <a href="/assets/img/masonry-portfolio/BFL3.jpg" data-gallery="gallery-brand-for-less" class="glightbox d-none"></a>
+                <a href="/assets/img/masonry-portfolio/BFL4.jpg" data-gallery="gallery-brand-for-less" class="glightbox d-none"></a>
+              </div>
+            </div>
+
+          </div><!-- End Portfolio Container -->
+        </div>
+      </div>
+    </section><!-- /Portfolio Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+      <div class="col-lg-4 col-md-6 footer-about">
+            <a class="logo d-flex align-items-center me-auto">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img loading="lazy" src="/assets/img/logo.png" alt=""> -->
+        <img loading="lazy" src="/assets//img/MLogo.png" alt="Merak One" class="sitename" />
+      </a>
+          <div style="letter-spacing: 1px;" class="footer-contact pt-3 montserrat">
+            <p><span style="font-weight: bold;">Head Office :</span><br/> PB NO: 12629, Mujahid Street,<br/> Riyadh, Saudi Arabia</p>
+            <p class="mt-2"><span style="font-weight: bold;" class="">Regional Office :</span><br/> Bahrain, KCity, Manama, Bahrain</p>
+            <p class="mt-2"><strong>Phone : </strong> <span>00966545059009</span></p>
+            <p class=""><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong><span>: 00966543669610</span></p>
+            
+            <p><strong>Email:</strong> <span> info@merakone.com</span></p>
+          </div>
+          <div class="social-links d-flex">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a class="active" href="/index.html">HOME</a></li>
+          <li><a href="/about/about.html">ABOUT US </a></li>
+          <li><a href="/services.html">SERVICES</a></li>
+          <li><a href="/clients.html">CLIENTS</a></li>
+          <li><a  href="/projects.html">PROJECTS</a></li>
+          <li><a href="/contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">TURNKEY FIT-OUT</a></li>
+            <li><a href="#">FURNITURE AND FITTINGS PRODUCTION</a></li>
+            <li><a href="#">OFFICES AND RESIDENCES</a></li>
+            <li><a href="#">POST-SHOP OPENING SERVICES</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Our Newsletter</h4>
+          <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+            <div class="loading">Loading</div>
+            <div class="error-message"></div>
+            <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">MerkOne</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://brandmount.in/">Brandmount</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+
+<!-- WhatsApp Floating Button -->
+<a style="margin-bottom: 50px;" href="https://wa.me/966545059009" target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">
+  <img loading="lazy" src="https://cdn-icons-png.flaticon.com/512/1384/1384055.png" alt="WhatsApp" width="30" height="30" />
+</a>
+
+<!-- Styles -->
+<style>
+  .whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: pulse 2s infinite;
+  }
+
+  .whatsapp-float:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.07); }
+    100% { transform: scale(1); }
+  }
+</style>
+
+</html>
